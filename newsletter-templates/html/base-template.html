@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>Golden Wings Robyn Newsletter</title>
+    
+    <!--[if mso]>
+    <noscript>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+    </noscript>
+    <![endif]-->
+    
+    <style>
+        /* Reset styles */
+        html, body {
+            margin: 0 !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+        
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+        
+        /* Remove spaces around the email design */
+        table, td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+        
+        /* Use a better rendering method when resizing images in IE. */
+        img {
+            -ms-interpolation-mode: bicubic;
+        }
+        
+        /* Prevent Windows 10 Mail from underlining links despite inline CSS. */
+        a[x-apple-data-detectors],
+        .unstyle-auto-detected-links a,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+        
+        /* Golden Wings Color Palette */
+        :root {
+            --golden-primary: #FFD700;
+            --golden-secondary: #FF6B6B;
+            --golden-accent: #FFA500;
+            --golden-dark: #333333;
+            --golden-light: #F8F9FA;
+            --golden-white: #FFFFFF;
+        }
+        
+        /* Main styles */
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #FFD700, #FF6B6B);
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+        }
+        
+        .content {
+            padding: 40px 30px;
+            background-color: #ffffff;
+        }
+        
+        .hero-image {
+            width: 100%;
+            max-width: 540px;
+            height: auto;
+            margin: 0 auto 30px;
+            border-radius: 10px;
+        }
+        
+        .headline {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333333;
+            margin: 0 0 20px 0;
+            text-align: center;
+            line-height: 1.3;
+        }
+        
+        .subheadline {
+            font-size: 18px;
+            color: #666666;
+            margin: 0 0 30px 0;
+            text-align: center;
+            line-height: 1.4;
+        }
+        
+        .body-text {
+            font-size: 16px;
+            color: #333333;
+            line-height: 1.6;
+            margin: 0 0 20px 0;
+        }
+        
+        .cta-container {
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #FFD700, #FF6B6B);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+        }
+        
+        .divider {
+            border: none;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #FFD700, transparent);
+            margin: 30px 0;
+        }
+        
+        .highlight-box {
+            background: #F8F9FA;
+            border-left: 4px solid #FFD700;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .social-section {
+            background: #F8F9FA;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        .social-buttons {
+            margin: 20px 0;
+        }
+        
+        .social-button {
+            display: inline-block;
+            margin: 0 10px;
+            padding: 10px 15px;
+            background: #333333;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        
+        .footer {
+            background: #333333;
+            color: #ffffff;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        .footer a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+        
+        .unsubscribe {
+            font-size: 12px;
+            color: #999999;
+            margin-top: 20px;
+        }
+        
+        .unsubscribe a {
+            color: #999999;
+            text-decoration: underline;
+        }
+        
+        /* Mobile styles */
+        @media only screen and (max-width: 600px) {
+            .email-container {
+                width: 100% !important;
+            }
+            
+            .content {
+                padding: 30px 20px !important;
+            }
+            
+            .headline {
+                font-size: 20px !important;
+            }
+            
+            .subheadline {
+                font-size: 16px !important;
+            }
+            
+            .cta-button {
+                padding: 12px 25px !important;
+                font-size: 14px !important;
+            }
+            
+            .social-button {
+                display: block !important;
+                margin: 5px auto !important;
+                max-width: 150px;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background-color: #f4f4f4;">
+    
+    <!-- Preheader text -->
+    <div style="display: none; max-height: 0; overflow: hidden;">
+        {{PREHEADER_TEXT}}
+    </div>
+    
+    <!-- Email container -->
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+            <td style="padding: 20px 0;">
+                <div class="email-container">
+                    
+                    <!-- Header -->
+                    <div class="header">
+                        <a href="https://www.golden-wings-robyn.com" class="logo">
+                            Golden Wings Robyn
+                        </a>
+                    </div>
+                    
+                    <!-- Main content -->
+                    <div class="content">
+                        <!-- Hero image placeholder -->
+                        <!-- <img src="{{HERO_IMAGE_URL}}" alt="Golden Wings Robyn" class="hero-image"> -->
+                        
+                        <h1 class="headline">{{HEADLINE}}</h1>
+                        
+                        <p class="subheadline">{{SUBHEADLINE}}</p>
+                        
+                        <div class="body-text">
+                            {{MAIN_CONTENT}}
+                        </div>
+                        
+                        <!-- CTA Button -->
+                        <div class="cta-container">
+                            <a href="{{CTA_LINK}}" class="cta-button">{{CTA_TEXT}}</a>
+                        </div>
+                        
+                        <!-- Optional highlight box -->
+                        <!-- <div class="highlight-box">
+                            <strong>{{HIGHLIGHT_TITLE}}</strong><br>
+                            {{HIGHLIGHT_CONTENT}}
+                        </div> -->
+                        
+                        <hr class="divider">
+                        
+                        <div class="body-text">
+                            {{ADDITIONAL_CONTENT}}
+                        </div>
+                    </div>
+                    
+                    <!-- Social section -->
+                    <div class="social-section">
+                        <h3 style="margin: 0 0 10px 0; color: #333333;">Follow Our Journey</h3>
+                        <p style="margin: 0 0 20px 0; color: #666666;">Stay connected for the latest updates</p>
+                        
+                        <div class="social-buttons">
+                            <a href="{{FACEBOOK_URL}}" class="social-button">Facebook</a>
+                            <a href="{{TWITTER_URL}}" class="social-button">Twitter</a>
+                            <a href="{{INSTAGRAM_URL}}" class="social-button">Instagram</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Footer -->
+                    <div class="footer">
+                        <p style="margin: 0 0 10px 0;">
+                            <strong>Golden Wings Robyn</strong><br>
+                            Creating amazing experiences, one wing at a time
+                        </p>
+                        
+                        <p style="margin: 0;">
+                            Visit us: <a href="https://www.golden-wings-robyn.com">www.golden-wings-robyn.com</a>
+                        </p>
+                        
+                        <div class="unsubscribe">
+                            <p>You're receiving this because you signed up for our Kickstarter pre-launch updates.</p>
+                            <p><a href="{{UNSUBSCRIBE_URL}}">Unsubscribe</a> | <a href="{{PREFERENCES_URL}}">Update Preferences</a></p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </td>
+        </tr>
+    </table>
+    
+</body>
+</html>
