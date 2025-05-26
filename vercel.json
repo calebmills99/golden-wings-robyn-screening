@@ -1,6 +1,6 @@
 {
   "functions": {
-    "analytics/api/pixel.js": {
+    "api/pixel.js": {
       "maxDuration": 10
     }
   },
