@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Wings Robyn - Kickstarter Pre-Launch</title>
+    <meta name="description" content="Join the Golden Wings Robyn Kickstarter pre-launch. A documentary 52 years in the making.">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #FFD700, #FF6B6B);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 800px;
+            animation: fadeIn 1s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .tagline {
+            font-size: 1.5rem;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+        
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 3rem;
+        }
+        
+        .link-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: white;
+            color: #333;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .link-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        
+        .link-button.primary {
+            background: #FFD700;
+            color: #333;
+        }
+        
+        .footer {
+            margin-top: 4rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .tagline { font-size: 1.2rem; }
+            .links { flex-direction: column; align-items: center; }
+            .link-button { width: 200px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✈️ Golden Wings Robyn</h1>
+        <p class="tagline">A documentary 52 years in the making</p>
+        
+        <div class="links">
+            <a href="/timeline.html" class="link-button primary">View Timeline</a>
+            <a href="/countdown-widget.html" class="link-button">Launch Countdown</a>
+            <a href="/signup-test.html" class="link-button">Get Notified</a>
+            <a href="/league-charter/" class="link-button">League Charter</a>
+        </div>
+        
+        <div class="footer">
+            <p>🌟 SLAY MODE: ACTIVATED 🌟</p>
+            <p style="margin-top: 0.5rem;">Golden Wingers Intergalactic League</p>
+        </div>
+    </div>
+</body>
+</html>
