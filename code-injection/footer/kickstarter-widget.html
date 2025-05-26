@@ -1,0 +1,58 @@
+<!-- Kickstarter Pre-Launch Widget -->
+<!-- This creates a floating "Notify Me" button for your Kickstarter campaign -->
+<style>
+  .kickstarter-prelaunch-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #FFD700, #FF6B6B);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .kickstarter-prelaunch-widget:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  }
+  
+  .kickstarter-prelaunch-widget svg {
+    width: 20px;
+    height: 20px;
+  }
+  
+  @media (max-width: 768px) {
+    .kickstarter-prelaunch-widget {
+      bottom: 10px;
+      right: 10px;
+      padding: 12px 20px;
+      font-size: 14px;
+    }
+  }
+</style>
+
+<a href="#signup-form" class="kickstarter-prelaunch-widget">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
+  </svg>
+  <span>Get Early Access</span>
+</a>
+
+<script>
+  // Smooth scroll to signup form when widget is clicked
+  document.querySelector('.kickstarter-prelaunch-widget').addEventListener('click', function(e) {
+    e.preventDefault();
+    const signupForm = document.querySelector('.newsletter-block, .email-signup, form[action*="email"]');
+    if (signupForm) {
+      signupForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  });
+</script>

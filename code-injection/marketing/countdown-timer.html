@@ -1,0 +1,57 @@
+<!-- Kickstarter Launch Countdown Timer -->
+<!-- Add this to a Code Block where you want the countdown to appear -->
+<div id="kickstarter-countdown" class="countdown-container">
+  <div class="countdown-item">
+    <div class="countdown-number" id="days">00</div>
+    <div class="countdown-label">Days</div>
+  </div>
+  <div class="countdown-item">
+    <div class="countdown-number" id="hours">00</div>
+    <div class="countdown-label">Hours</div>
+  </div>
+  <div class="countdown-item">
+    <div class="countdown-number" id="minutes">00</div>
+    <div class="countdown-label">Minutes</div>
+  </div>
+  <div class="countdown-item">
+    <div class="countdown-number" id="seconds">00</div>
+    <div class="countdown-label">Seconds</div>
+  </div>
+</div>
+
+<script>
+// Set your Kickstarter launch date here (YYYY, MM-1, DD, HH, MM, SS)
+// Note: Month is 0-indexed (January = 0, December = 11)
+const launchDate = new Date(2025, 1, 14, 12, 0, 0); // February 14, 2025 at 12:00 PM
+
+function updateCountdown() {
+  const now = new Date();
+  const difference = launchDate - now;
+  
+  if (difference > 0) {
+    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+    
+    document.getElementById('days').textContent = String(days).padStart(2, '0');
+    document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+    document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+    document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+  } else {
+    // Campaign has launched!
+    document.getElementById('kickstarter-countdown').innerHTML = `
+      <div style="text-align: center; width: 100%;">
+        <h2 style="color: #FFD700; margin-bottom: 1rem;">We're LIVE on Kickstarter! 🚀</h2>
+        <a href="YOUR_KICKSTARTER_URL" class="sqs-block-button-element" style="display: inline-block;">
+          Back Us Now
+        </a>
+      </div>
+    `;
+  }
+}
+
+// Update countdown immediately and then every second
+updateCountdown();
+setInterval(updateCountdown, 1000);
+</script>

@@ -1,0 +1,80 @@
+<!-- Enhanced Email Signup Tracking and Validation -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Find all email signup forms on the page
+  const emailForms = document.querySelectorAll('.newsletter-form, .form-block form, form[action*="email"]');
+  
+  emailForms.forEach(form => {
+    form.addEventListener('submit', function(e) {
+      const emailInput = form.querySelector('input[type="email"]');
+      
+      if (emailInput && emailInput.value) {
+        // Track signup attempt in Google Analytics
+        if (typeof gtag !== 'undefined') {
+          gtag('event', 'kickstarter_signup', {
+            'event_category': 'engagement',
+            'event_label': 'pre_launch_signup'
+          });
+        }
+        
+        // Track in Facebook Pixel
+        if (typeof fbq !== 'undefined') {
+          fbq('track', 'Lead', {
+            content_name: 'Kickstarter Pre-Launch',
+            content_category: 'Email Signup'
+          });
+        }
+        
+        // Add loading state
+        form.classList.add('submitting');
+        const submitButton = form.querySelector('input[type="submit"], button[type="submit"]');
+        if (submitButton) {
+          submitButton.disabled = true;
+        }
+      }
+    });
+  });
+  
+  // Success message enhancement
+  const observer = new MutationObserver(function(mutations) {
+    mutations.forEach(function(mutation) {
+      if (mutation.addedNodes.length) {
+        const successMessages = document.querySelectorAll('.form-submission-text, .newsletter-form-success');
+        successMessages.forEach(msg => {
+          if (msg.textContent && !msg.classList.contains('enhanced')) {
+            msg.classList.add('enhanced');
+            msg.innerHTML = `
+              <div style="text-align: center; padding: 2rem;">
+                <svg style="width: 60px; height: 60px; color: #4CAF50; margin-bottom: 1rem;" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <h3 style="color: #333; margin-bottom: 0.5rem;">You're on the list! 🎉</h3>
+                <p style="color: #666;">We'll notify you as soon as the Golden Wings Robyn Kickstarter campaign goes live!</p>
+              </div>
+            `;
+          }
+        });
+      }
+    });
+  });
+  
+  observer.observe(document.body, { childList: true, subtree: true });
+});
+</script>
+
+<style>
+/* Success message styling */
+.form-submission-text.enhanced,
+.newsletter-form-success.enhanced {
+  background: linear-gradient(135deg, #FFD700, #FF6B6B);
+  padding: 3px !important;
+  border-radius: 20px;
+  margin: 2rem 0;
+}
+
+.form-submission-text.enhanced > div,
+.newsletter-form-success.enhanced > div {
+  background: white;
+  border-radius: 17px;
+}
+</style>

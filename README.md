@@ -1,59 +1,65 @@
-# Golden Wings Robyn - Kickstarter Pre-Launch
+# Golden Wings Robyn - Squarespace Kickstarter Campaign
 
-Welcome to the Golden Wings Robyn Kickstarter pre-launch campaign website repository.
+Custom code repository for the Golden Wings Robyn Kickstarter pre-launch campaign on Squarespace.
 
-## 🚀 About
+## 🎯 Purpose
 
-This website serves as the pre-launch landing page for the Golden Wings Robyn Kickstarter campaign. Visitors can sign up to be notified when the campaign goes live.
+This repository contains custom code injections, tracking scripts, and marketing integrations for your Squarespace website at www.golden-wings-robyn.com.
 
-## 🛠️ Technologies Used
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-
-## 📁 Project Structure
+## 📁 Repository Structure
 
 ```
 golden-wings-robyn-kickstarter/
-├── index.html          # Main landing page
-├── css/
-│   └── style.css      # Styles
-├── js/
-│   └── main.js        # JavaScript functionality
-├── images/            # Image assets
-├── assets/            # Other assets
-└── README.md          # This file
+├── code-injection/
+│   ├── header/           # Code for Settings > Advanced > Code Injection > Header
+│   ├── footer/           # Code for Settings > Advanced > Code Injection > Footer
+│   ├── custom-css/       # Custom CSS for Design > Custom CSS
+│   └── marketing/        # Marketing and analytics scripts
+├── assets/               # Images and files to upload to Squarespace
+└── README.md            # This file
 ```
 
-## 🚦 Getting Started
+## 🚀 How to Use
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/golden-wings-robyn-kickstarter.git
-   ```
+### 1. Code Injection (Settings > Advanced > Code Injection)
 
-2. Open `index.html` in your web browser to view the site locally.
+**Header Code:** Copy contents from `code-injection/header/` files
+**Footer Code:** Copy contents from `code-injection/footer/` files
 
-## 🎯 Features
+### 2. Custom CSS (Design > Custom CSS)
 
-- Responsive design
-- Email signup form
-- Smooth scrolling navigation
-- Animation on scroll
-- SEO optimized
+Copy contents from `code-injection/custom-css/` files
 
-## 📝 To-Do
+### 3. Marketing Tools
 
-- [ ] Connect email signup to backend service
-- [ ] Add actual project images
-- [ ] Update social media links
-- [ ] Add Google Analytics
-- [ ] Implement countdown timer to launch date
+Scripts in `code-injection/marketing/` for:
+- Kickstarter pre-launch widget
+- Email capture enhancement
+- Analytics tracking
+- Social media pixels
 
-## 🤝 Contributing
+## 🛠️ Squarespace Integration Points
 
-Feel free to submit issues and pull requests.
+- **Code Injection**: Add custom HTML/JS/CSS
+- **Custom CSS**: Override default styles
+- **Code Blocks**: Add custom functionality to specific pages
+- **Marketing**: Integrate third-party tools
+
+## 📝 Kickstarter Campaign Checklist
+
+- [ ] Install Kickstarter pre-launch widget
+- [ ] Set up email capture with Mailchimp/ConvertKit
+- [ ] Add Facebook Pixel for retargeting
+- [ ] Configure Google Analytics
+- [ ] Create countdown timer
+- [ ] Add social sharing buttons
+- [ ] Set up referral tracking
+
+## 🔗 Resources
+
+- [Squarespace Code Injection Guide](https://support.squarespace.com/hc/en-us/articles/205815908)
+- [Kickstarter Pre-Launch Best Practices](https://www.kickstarter.com/blog)
+- [Squarespace Developer Platform](https://developers.squarespace.com)
 
 ## 📄 License
 

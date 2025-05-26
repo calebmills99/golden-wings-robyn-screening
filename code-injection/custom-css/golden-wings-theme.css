@@ -1,0 +1,149 @@
+/* Golden Wings Robyn - Custom Squarespace Theme Overrides */
+
+:root {
+  --golden-wings-primary: #FFD700;
+  --golden-wings-secondary: #FF6B6B;
+  --golden-wings-accent: #FFA500;
+  --golden-wings-dark: #333333;
+  --golden-wings-light: #F8F9FA;
+}
+
+/* Enhanced button styles */
+.sqs-block-button-element,
+.newsletter-form-button,
+.form-submit input[type="submit"] {
+  background: linear-gradient(135deg, var(--golden-wings-primary), var(--golden-wings-secondary)) !important;
+  border: none !important;
+  border-radius: 50px !important;
+  padding: 15px 30px !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3) !important;
+}
+
+.sqs-block-button-element:hover,
+.newsletter-form-button:hover,
+.form-submit input[type="submit"]:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5) !important;
+}
+
+/* Header enhancements */
+.header-title {
+  background: linear-gradient(135deg, var(--golden-wings-primary), var(--golden-wings-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Newsletter signup enhancement */
+.newsletter-block {
+  background: var(--golden-wings-light);
+  padding: 3rem !important;
+  border-radius: 20px;
+  box-shadow: 0 5px 30px rgba(0,0,0,0.1);
+}
+
+.newsletter-form-field-wrapper input {
+  border: 2px solid #E0E0E0 !important;
+  border-radius: 50px !important;
+  padding: 15px 20px !important;
+  font-size: 16px !important;
+  transition: border-color 0.3s ease !important;
+}
+
+.newsletter-form-field-wrapper input:focus {
+  border-color: var(--golden-wings-primary) !important;
+  outline: none !important;
+}
+
+/* Image hover effects */
+.sqs-block-image img {
+  transition: transform 0.3s ease !important;
+}
+
+.sqs-block-image:hover img {
+  transform: scale(1.05);
+}
+
+/* Section backgrounds */
+.page-section:nth-child(even) {
+  background: var(--golden-wings-light);
+}
+
+/* Countdown timer styling (if you add one) */
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.countdown-item {
+  text-align: center;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  min-width: 100px;
+}
+
+.countdown-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--golden-wings-primary);
+}
+
+.countdown-label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: var(--golden-wings-dark);
+  letter-spacing: 1px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .newsletter-block {
+    padding: 2rem 1rem !important;
+  }
+  
+  .countdown-container {
+    gap: 1rem;
+  }
+  
+  .countdown-item {
+    min-width: 70px;
+    padding: 1rem;
+  }
+  
+  .countdown-number {
+    font-size: 1.8rem;
+  }
+}
+
+/* Loading animation for forms */
+.submitting .form-submit input[type="submit"] {
+  position: relative;
+  color: transparent !important;
+}
+
+.submitting .form-submit input[type="submit"]::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  top: 50%;
+  left: 50%;
+  margin-left: -10px;
+  margin-top: -10px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spinner 0.8s linear infinite;
+}
+
+@keyframes spinner {
+  to { transform: rotate(360deg); }
+}
