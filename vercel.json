@@ -4,12 +4,6 @@
       "maxDuration": 10
     }
   },
-  "env": {
-    "GA4_MEASUREMENT_ID": "@ga4_measurement_id",
-    "GA4_API_SECRET": "@ga4_api_secret",
-    "DATABASE_URL": "@database_url",
-    "WEBHOOK_URL": "@webhook_url"
-  },
   "headers": [
     {
       "source": "/api/pixel",
