@@ -82,7 +82,7 @@
                         <div class="urgent-box">
                             <h3 style="margin: 0 0 15px 0; font-size: 20px;">⏰ Early Bird Special - Limited Time!</h3>
                             <p style="margin: 0 0 20px 0; font-size: 16px;">The first 100 backers get exclusive pricing and bonuses</p>
-                            <a href="https://www.kickstarter.com/projects/golden-wings-robyn" style="display: inline-block; background: white; color: #FF6B6B; text-decoration: none; padding: 15px 30px; border-radius: 50px; font-weight: bold; font-size: 16px; text-transform: uppercase;">Back Us Now</a>
+                            <a href="https://{{YOUR_VERCEL_APP}}.vercel.app/api/redirect?url=https%3A//www.kickstarter.com/projects/golden-wings-robyn&campaign=kickstarter-launch&email_type=launch&action=cta-click&subscriber_id={{SUBSCRIBER_ID}}" style="display: inline-block; background: white; color: #FF6B6B; text-decoration: none; padding: 15px 30px; border-radius: 50px; font-weight: bold; font-size: 16px; text-transform: uppercase;">Back Us Now</a>
                         </div>
                         
                         <div class="body-text">
@@ -189,6 +189,10 @@
             </td>
         </tr>
     </table>
+    
+    <!-- Golden Wings Analytics Tracking Pixel -->
+    <img src="https://{{YOUR_VERCEL_APP}}.vercel.app/api/pixel?campaign=kickstarter-launch&email_type=launch&subscriber_id={{SUBSCRIBER_ID}}" 
+         alt="" width="1" height="1" style="display:none !important; visibility:hidden !important; opacity:0 !important; position:absolute !important; top:-9999px !important;">
     
 </body>
 </html>
