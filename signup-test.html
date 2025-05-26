@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Wings Robyn - A/B Test Signup</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #F8F9FA, #FFF8E1);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        
+        .signup-container {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #FFD700, #FF6B6B);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 2rem;
+        }
+        
+        .headline {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+        
+        .subheadline {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2rem;
+            line-height: 1.5;
+        }
+        
+        .urgency-banner {
+            background: linear-gradient(135deg, #FF6B6B, #FFD700);
+            color: white;
+            padding: 0.75rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            font-weight: bold;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        
+        .benefits {
+            text-align: left;
+            margin: 2rem 0;
+            background: #F8F9FA;
+            padding: 1.5rem;
+            border-radius: 10px;
+        }
+        
+        .benefits ul {
+            list-style: none;
+        }
+        
+        .benefits li {
+            padding: 0.5rem 0;
+            position: relative;
+            padding-left: 2rem;
+        }
+        
+        .benefits li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #FFD700;
+            font-weight: bold;
+        }
+        
+        .signup-form {
+            margin: 2rem 0;
+        }
+        
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #E0E0E0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: #FFD700;
+        }
+        
+        .submit-button {
+            width: 100%;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .submit-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .privacy-note {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 1rem;
+        }
+        
+        .variant-indicator {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: #333;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+        
+        .loading {
+            opacity: 0.7;
+            pointer-events: none;
+        }
+        
+        .success {
+            background: #4CAF50 !important;
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <div class="logo">Golden Wings Robyn</div>
+        
+        <div id="signup-content">
+            <div class="headline" id="headline">Loading...</div>
+            <div class="subheadline" id="subheadline">Preparing your personalized experience...</div>
+            
+            <div id="urgency-banner" class="urgency-banner" style="display: none;">
+                <span id="urgency-text"></span>
+            </div>
+            
+            <div class="benefits" id="benefits" style="display: none;">
+                <ul id="benefits-list"></ul>
+            </div>
+            
+            <form class="signup-form" id="signup-form" style="display: none;">
+                <div class="form-group">
+                    <input type="email" id="email" class="form-input" placeholder="Enter your email address" required>
+                </div>
+                <button type="submit" id="submit-button" class="submit-button">
+                    <span id="button-text">Join Now</span>
+                </button>
+            </form>
+            
+            <div class="privacy-note" style="display: none;" id="privacy-note">
+                We respect your privacy. Unsubscribe at any time.
+            </div>
+        </div>
+    </div>
+    
+    <div class="variant-indicator" id="variant-indicator">Loading...</div>
+    
+    <script>
+        let currentVariant = null;
+        
+        async function loadABTest() {
+            try {
+                const response = await fetch('/api/ab-test');
+                const data = await response.json();
+                currentVariant = data;
+                
+                // Update content based on variant
+                document.getElementById('headline').textContent = data.headline;
+                document.getElementById('subheadline').textContent = data.subheadline;
+                document.getElementById('button-text').textContent = data.buttonText;
+                document.getElementById('variant-indicator').textContent = `Variant ${data.variant}`;
+                
+                // Set button color
+                const button = document.getElementById('submit-button');
+                button.style.background = `linear-gradient(135deg, ${data.buttonColor}, #FF6B6B)`;
+                
+                // Show urgency banner if variant B
+                if (data.urgency) {
+                    document.getElementById('urgency-text').textContent = data.urgencyText;
+                    document.getElementById('urgency-banner').style.display = 'block';
+                }
+                
+                // Show benefits
+                const benefitsList = document.getElementById('benefits-list');
+                benefitsList.innerHTML = '';
+                data.benefits.forEach(benefit => {
+                    const li = document.createElement('li');
+                    li.textContent = benefit;
+                    benefitsList.appendChild(li);
+                });
+                
+                // Show all elements
+                document.getElementById('benefits').style.display = 'block';
+                document.getElementById('signup-form').style.display = 'block';
+                document.getElementById('privacy-note').style.display = 'block';
+                
+            } catch (error) {
+                console.error('Error loading A/B test:', error);
+                // Fallback to variant A
+                document.getElementById('headline').textContent = 'Be the First to Know!';
+                document.getElementById('subheadline').textContent = 'Join our exclusive pre-launch list';
+                document.getElementById('variant-indicator').textContent = 'Fallback';
+            }
+        }
+        
+        // Handle form submission
+        document.getElementById('signup-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const button = document.getElementById('submit-button');
+            const originalText = button.innerHTML;
+            
+            // Show loading state
+            button.innerHTML = 'Joining...';
+            button.disabled = true;
+            document.querySelector('.signup-container').classList.add('loading');
+            
+            try {
+                // Track the conversion
+                await fetch('/api/pixel', {
+                    method: 'GET',
+                    credentials: 'include',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    // Add conversion tracking parameters
+                    signal: new URL('/api/pixel?' + new URLSearchParams({
+                        campaign: 'ab-test-signup',
+                        email_type: 'conversion',
+                        action: 'signup',
+                        variant: currentVariant?.variant || 'unknown',
+                        subscriber_id: email.split('@')[0], // Use email prefix as ID
+                        custom_data: JSON.stringify({
+                            variant: currentVariant?.variant,
+                            headline: currentVariant?.headline,
+                            timestamp: new Date().toISOString()
+                        })
+                    }), window.location.origin).href
+                });
+                
+                // Show success
+                document.getElementById('signup-content').innerHTML = `
+                    <div class="success">
+                        <h2>🎉 Welcome to the Golden Wings family!</h2>
+                        <p>Check your email for confirmation and exclusive updates.</p>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">
+                            Variant: ${currentVariant?.variant || 'Unknown'}
+                        </p>
+                    </div>
+                `;
+                
+            } catch (error) {
+                console.error('Error submitting signup:', error);
+                button.innerHTML = 'Try Again';
+                button.disabled = false;
+                document.querySelector('.signup-container').classList.remove('loading');
+            }
+        });
+        
+        // Load A/B test on page load
+        loadABTest();
+    </script>
+</body>
+</html>
