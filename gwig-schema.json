@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GWIG Configuration Schema",
+  "description": "Golden Wings Intergalactic configuration for maximum slay",
+  "type": "object",
+  "required": ["name", "version", "slayLevel"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Project name"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "slayLevel": {
+      "type": "string",
+      "enum": ["BUILDING", "LEGENDARY", "COSMIC", "MAXIMUM"],
+      "description": "Current slay intensity"
+    },
+    "branding": {
+      "type": "object",
+      "properties": {
+        "colors": {
+          "type": "object",
+          "properties": {
+            "primary": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+            "secondary": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+          }
+        },
+        "animations": {
+          "type": "object",
+          "properties": {
+            "slayPulse": { "type": "boolean" },
+            "goldenGlow": { "type": "boolean" },
+            "wigSnatch": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "intergalactic": {
+      "type": "object",
+      "properties": {
+        "leagueCharter": { "type": "boolean" },
+        "slaytonverse": {
+          "type": "object",
+          "properties": {
+            "activated": { "type": "boolean" },
+            "vibrationFrequency": {
+              "type": "string",
+              "enum": ["quantum", "subatomic", "cosmic", "transcendent"]
+            }
+          }
+        },
+        "wigSnatching": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "radius": {
+              "type": "string",
+              "enum": ["local", "global", "galactic", "multiversal"]
+            },
+            "intensity": {
+              "type": "string",
+              "enum": ["MILD", "MODERATE", "SEVERE", "MAXIMUM"]
+            }
+          }
+        }
+      }
+    },
+    "cosmic": {
+      "type": "object",
+      "properties": {
+        "hennySaturation": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "snapCount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "transcendenceFactor": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

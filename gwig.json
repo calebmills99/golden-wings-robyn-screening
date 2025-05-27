@@ -1,0 +1,120 @@
+{
+  "$schema": "./gwig-schema.json",
+  "name": "Golden Wings Robyn Kickstarter",
+  "version": "1.0.0",
+  "slayLevel": "COSMIC",
+  "description": "Official digital presence for Golden Wings: A 52-year documentary journey",
+  
+  "branding": {
+    "colors": {
+      "primary": "#FFD700",
+      "secondary": "#FF6B6B",
+      "accent": "#FFA500",
+      "cosmic": {
+        "light": "#FFF8E1",
+        "dark": "#1A1A2E"
+      }
+    },
+    "fonts": {
+      "heading": "system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "body": "system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "accent": "Georgia, serif"
+    },
+    "animations": {
+      "slayPulse": true,
+      "goldenGlow": true,
+      "wigSnatch": true,
+      "cosmicRotate": true
+    }
+  },
+  
+  "features": {
+    "analytics": {
+      "enabled": true,
+      "pixel": "/api/pixel",
+      "tracking": ["opens", "clicks", "conversions"],
+      "abTesting": true
+    },
+    "countdown": {
+      "enabled": true,
+      "launchDate": "2025-02-14T12:00:00-06:00",
+      "endpoint": "/api/countdown"
+    },
+    "newsletter": {
+      "enabled": true,
+      "templates": [
+        "welcome",
+        "campaign-update",
+        "launch-announcement"
+      ],
+      "provider": "custom"
+    },
+    "timeline": {
+      "enabled": true,
+      "startYear": 1968,
+      "milestones": 9
+    }
+  },
+  
+  "deployment": {
+    "platform": "vercel",
+    "domains": [
+      "golden-wings-robyn-kickstarter.vercel.app",
+      "golden-wings-robyn.com"
+    ],
+    "environment": "production"
+  },
+  
+  "intergalactic": {
+    "leagueCharter": true,
+    "slaytonverse": {
+      "activated": true,
+      "vibrationFrequency": "subatomic",
+      "missSlaytoniaVUORSE": {
+        "status": "LEGENDARY",
+        "glamorCanonfire": true
+      }
+    },
+    "wigSnatching": {
+      "enabled": true,
+      "radius": "multiversal",
+      "intensity": "MAXIMUM"
+    }
+  },
+  
+  "documentary": {
+    "title": "Golden Wings: Fifty Year Flight Path",
+    "director": "Caleb Mills Stewart",
+    "subject": "Robyn Stewart",
+    "runtime": "TBD",
+    "festivals": [
+      "Silicon Beach Film Festival",
+      "Clown International Film Festival",
+      "Magic Silver Screen",
+      "NewsFest Film Festival",
+      "ARFF Amsterdam"
+    ],
+    "awards": 14
+  },
+  
+  "kickstarter": {
+    "status": "pre-launch",
+    "goal": 25000,
+    "earlyBirdTiers": 3,
+    "deliveryDate": "2025-08",
+    "campaignDuration": 30
+  },
+  
+  "social": {
+    "facebook": "https://facebook.com/goldenwingsrobyn",
+    "twitter": "https://twitter.com/goldenwingsrobyn",
+    "instagram": "https://instagram.com/goldenwingsrobyn",
+    "kickstarter": "https://kickstarter.com/projects/golden-wings-robyn"
+  },
+  
+  "cosmic": {
+    "hennySaturation": 100,
+    "snapCount": 3,
+    "transcendenceFactor": "∞"
+  }
+}
