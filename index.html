@@ -1,108 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Golden Wings Robyn - Kickstarter Pre-Launch</title>
-    <meta name="description" content="Join the Golden Wings Robyn Kickstarter pre-launch. A documentary 52 years in the making.">
-    
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: linear-gradient(135deg, #FFD700, #FF6B6B);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            text-align: center;
-            padding: 2rem;
-        }
-        
-        .container {
-            max-width: 800px;
-            animation: fadeIn 1s ease-out;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-        }
-        
-        .tagline {
-            font-size: 1.5rem;
-            margin-bottom: 3rem;
-            opacity: 0.9;
-        }
-        
-        .links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            justify-content: center;
-            margin-top: 3rem;
-        }
-        
-        .link-button {
-            display: inline-block;
-            padding: 1rem 2rem;
-            background: white;
-            color: #333;
-            text-decoration: none;
-            border-radius: 50px;
-            font-weight: bold;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-        }
-        
-        .link-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
-        }
-        
-        .link-button.primary {
-            background: #FFD700;
-            color: #333;
-        }
-        
-        .footer {
-            margin-top: 4rem;
-            font-size: 0.9rem;
-            opacity: 0.8;
-        }
-        
-        @media (max-width: 768px) {
-            h1 { font-size: 2rem; }
-            .tagline { font-size: 1.2rem; }
-            .links { flex-direction: column; align-items: center; }
-            .link-button { width: 200px; text-align: center; }
-        }
-    </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Golden Wings Robyn | Documentary Kickstarter Preview</title>
+  <meta
+    name="description"
+    content="A simplified GitHub Pages home for Golden Wings Robyn – the documentary capturing a 52-year aviation legacy."
+  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f5b301' d='M16 4l4 10h10l-8 6 3 10-9-6-9 6 3-10-8-6h10z'/%3E%3C/svg%3E" />
+  <script defer src="assets/js/main.js"></script>
 </head>
 <body>
-    <div class="container">
-        <h1>✈️ Golden Wings Robyn</h1>
-        <p class="tagline">A documentary 52 years in the making</p>
-        
-        <div class="links">
-            <a href="/timeline.html" class="link-button primary">View Timeline</a>
-            <a href="/countdown-widget.html" class="link-button">Launch Countdown</a>
-            <a href="/signup-test.html" class="link-button">Get Notified</a>
-            <a href="/league-charter/" class="link-button">League Charter</a>
-        </div>
-        
-        <div class="footer">
-            <p>🌟 SLAY MODE: ACTIVATED 🌟</p>
-            <p style="margin-top: 0.5rem;">Golden Wingers Intergalactic League</p>
-        </div>
+  <header class="site-header">
+    <div class="wrapper">
+      <a class="brand" href="#hero"><span>GW</span> Golden Wings Robyn</a>
+      <nav class="site-nav">
+        <a href="#story">Story</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#countdown">Launch</a>
+        <a href="#join">Get Updates</a>
+        <a href="#charter">League Charter</a>
+      </nav>
     </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="wrapper">
+        <div class="hero-card">
+          <div>
+            <p class="badge">Kickstarter Preview • Documentary</p>
+            <h1>52 Years of Flight, Family, and Fearless Creativity</h1>
+            <p class="lead">
+              Golden Wings Robyn chronicles the journey of Robyn Stewart and the Golden Wingers Intergalactic League. This
+              GitHub Pages site keeps the community updated while we prepare the full Kickstarter experience.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#join">Join the Flight Crew</a>
+              <a class="button secondary" href="#timeline">Explore the Legacy</a>
+            </div>
+          </div>
+          <div class="highlight-card">
+            <strong>Built for GitHub Pages</strong>
+            <p>
+              Drop this repository into a <code>main</code> or <code>gh-pages</code> branch and your campaign hub is live. No
+              Webflow exports. No proprietary widgets. Just a fast, accessible static site you can iterate on in minutes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section">
+      <div class="wrapper">
+        <div class="section-header">
+          <h2>The Story We Are Telling</h2>
+          <p>
+            Golden Wings Robyn is more than a documentary—it is the collective memory of a family whose creativity carried
+            them through half a century of aviation history.
+          </p>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Legacy in Motion</h3>
+            <p>
+              Jay Ricks revolutionized pilot training at American Airlines with immersive slide decks and simulation tools,
+              opening doors for future aviators of every background.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>Robyn Takes the Lead</h3>
+            <p>
+              Robyn Stewart’s career began in 1971 and has since woven together aviation, music, and community organizing—
+              the heart of our upcoming film.
+            </p>
+          </article>
+          <article class="story-card">
+            <h3>The Golden Wingers</h3>
+            <p>
+              The Golden Wingers Intergalactic League keeps “Slay Mode” activated. Fans, friends, and family gather to
+              celebrate the stories, art, and memories that fuel the Kickstarter launch.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="wrapper">
+        <div class="section-header">
+          <h2>Flight Path Highlights</h2>
+          <p>A quick look at milestones that shaped the documentary narrative.</p>
+        </div>
+        <ul class="timeline">
+          <li data-year="1968">
+            <h3>Training Futures at American Airlines</h3>
+            <p>Jay Ricks joins the flight academy and begins developing new tools that make complex aircraft more accessible.</p>
+          </li>
+          <li data-year="1969">
+            <h3>The 747 Era Takes Off</h3>
+            <p>
+              24,000+ instructional slides bring Boeing’s queen of the skies to life. Jay’s work sets the reference for pilot
+              training worldwide.
+            </p>
+          </li>
+          <li data-year="1971">
+            <h3>Robyn Stewart Earns Her Wings</h3>
+            <p>Robyn graduates as a stewardess, beginning a lifetime of service, storytelling, and radical hospitality.</p>
+          </li>
+          <li data-year="1980s">
+            <h3>Community, Music, and Movement</h3>
+            <p>
+              The Stewart family blends art and aviation—producing concerts, archiving stories, and elevating Black
+              excellence in the skies.
+            </p>
+          </li>
+          <li data-year="2024">
+            <h3>Documentary Production Sprint</h3>
+            <p>Decades of archives are digitized and the Golden Wingers League organizes the Kickstarter pre-launch mission.</p>
+          </li>
+          <li data-year="2025">
+            <h3>Kickstarter Launch Window</h3>
+            <p>We’re taking the story global with community screenings, behind-the-scenes updates, and live celebrations.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="countdown" class="section">
+      <div class="wrapper">
+        <div class="section-header">
+          <h2>Countdown to Liftoff</h2>
+          <p>Mark your calendar for the Kickstarter launch. We’ll update this target as we finalize the schedule.</p>
+        </div>
+        <div class="highlight-card" data-countdown-date="2025-05-15T16:00:00-05:00">
+          <strong>Launch Target: May 15, 2025</strong>
+          <p>Expect a premiere trailer, live Q&amp;A, and Golden Wing surprises. Follow along and invite a friend.</p>
+          <div class="countdown-grid">
+            <div class="countdown-tile" data-countdown-target="days">
+              <strong>00</strong>
+              <span>Days</span>
+            </div>
+            <div class="countdown-tile" data-countdown-target="hours">
+              <strong>00</strong>
+              <span>Hours</span>
+            </div>
+            <div class="countdown-tile" data-countdown-target="minutes">
+              <strong>00</strong>
+              <span>Minutes</span>
+            </div>
+            <div class="countdown-tile" data-countdown-target="seconds">
+              <strong>00</strong>
+              <span>Seconds</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="section">
+      <div class="wrapper">
+        <div class="newsletter">
+          <div>
+            <h2>Get Launch Updates</h2>
+            <p>
+              Drop your email below to receive Kickstarter announcements, archival reveals, and invites to digital watch
+              parties. Replace the form action with your favorite email tool (Mailchimp, ConvertKit, Buttondown—you name it).
+            </p>
+          </div>
+          <form action="https://formspree.io/f/your-form-id" method="POST">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" name="email" placeholder="you@example.com" required />
+            <button class="button primary" type="submit">Keep Me Posted</button>
+          </form>
+          <small>
+            Prefer a direct line? Email
+            <a href="mailto:crew@goldenwingsrobyn.com">crew@goldenwingsrobyn.com</a>
+            and we’ll add you manually.
+          </small>
+        </div>
+      </div>
+    </section>
+
+    <section id="charter" class="section">
+      <div class="wrapper">
+        <div class="section-header">
+          <h2>Golden Wingers Intergalactic League Charter</h2>
+          <p>
+            A condensed version of the charter keeps the core principles close while we finalize the full digital booklet.
+          </p>
+        </div>
+        <div class="charter-card">
+          <p>
+            The League exists to preserve legacies, activate creative energy, and make sure every Golden Winger feels seen.
+            Here’s the short list we live by:
+          </p>
+          <ol class="charter-list">
+            <li>Honor the archives and name the ancestors who got us here.</li>
+            <li>Create spaces where art, aviation, and mutual aid intersect.</li>
+            <li>Share the mic—every voice in the hangar matters.</li>
+            <li>Keep Slay Mode activated and invite others into the joy.</li>
+          </ol>
+          <p>
+            Want the full charter PDF? Open an issue on GitHub or email us—this project runs on collaboration.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <div>
+        <strong>Golden Wings Robyn</strong>
+        <p>© 2025 Golden Wingers Intergalactic League. Made with ✨ on GitHub Pages.</p>
+      </div>
+      <nav>
+        <a href="https://github.com/Golden-Wings-Robyn" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="#join">Newsletter</a>
+        <a href="#hero" class="back-to-top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,66 +1,53 @@
-# Golden Wings Robyn - Squarespace Kickstarter Campaign
+# Golden Wings Robyn – GitHub Pages Launchpad
 
-Custom code repository for the Golden Wings Robyn Kickstarter pre-launch campaign on Squarespace.
+This repository now hosts a lightweight, static landing page for the Golden Wings Robyn documentary campaign. Everything is
+plain HTML, CSS, and a sprinkle of vanilla JavaScript so you can deploy to GitHub Pages (or any static host) without
+relying on Webflow exports or site-builder lock-in.
 
-## 🎯 Purpose
+## ✨ Highlights
 
-This repository contains custom code injections, tracking scripts, and marketing integrations for your Squarespace website at www.golden-wings-robyn.com.
+- **Single-page layout** built with accessible, semantic HTML.
+- **Shared styling** powered by `assets/css/styles.css`—no build tools required.
+- **Launch countdown** handled by a tiny script in `assets/js/main.js`.
+- **Newsletter capture block** that you can wire to your preferred email provider.
+- **Charter snapshot** summarizing the Golden Wingers Intergalactic League principles.
 
-## 📁 Repository Structure
+## 🚀 Deploy on GitHub Pages
+
+1. Fork or clone this repository.
+2. Push the contents to your `main` branch (or enable Pages from a `gh-pages` branch).
+3. In GitHub, open **Settings → Pages** and choose the branch + `/ (root)` directory.
+4. Wait for the Pages build to finish—your site will appear at `https://<username>.github.io/<repo>/`.
+
+That’s it. No dependencies, no build step.
+
+## 🛠️ Customize
+
+| Area | File(s) | Notes |
+| --- | --- | --- |
+| Hero copy, story highlights, timeline items | [`index.html`](index.html) | Edit text and links directly. |
+| Colors, typography, layout | [`assets/css/styles.css`](assets/css/styles.css) | Adjust CSS variables at the top for quick theme tweaks. |
+| Launch countdown | [`assets/js/main.js`](assets/js/main.js) | Update the `data-countdown-date` attribute in the HTML. |
+| Newsletter form | [`index.html`](index.html) | Replace the `action` attribute with Mailchimp, ConvertKit, Buttondown, etc. |
+
+## 📦 Repository Layout
 
 ```
-golden-wings-robyn-kickstarter/
-├── code-injection/
-│   ├── header/           # Code for Settings > Advanced > Code Injection > Header
-│   ├── footer/           # Code for Settings > Advanced > Code Injection > Footer
-│   ├── custom-css/       # Custom CSS for Design > Custom CSS
-│   └── marketing/        # Marketing and analytics scripts
-├── assets/               # Images and files to upload to Squarespace
-└── README.md            # This file
+.
+├── assets/
+│   ├── css/
+│   │   └── styles.css    # Global styles for the landing page
+│   └── js/
+│       └── main.js       # Countdown + smooth scrolling helpers
+├── index.html            # Single-page site for GitHub Pages
+├── analytics/            # Legacy analytics snippets (optional)
+├── api/                  # Legacy integration notes (optional)
+└── ...                   # Additional historical assets and experiments
 ```
 
-## 🚀 How to Use
+Feel free to prune any legacy folders you no longer need—the landing page only depends on the files listed above.
 
-### 1. Code Injection (Settings > Advanced > Code Injection)
+## 🤝 Contributing
 
-**Header Code:** Copy contents from `code-injection/header/` files
-**Footer Code:** Copy contents from `code-injection/footer/` files
-
-### 2. Custom CSS (Design > Custom CSS)
-
-Copy contents from `code-injection/custom-css/` files
-
-### 3. Marketing Tools
-
-Scripts in `code-injection/marketing/` for:
-- Kickstarter pre-launch widget
-- Email capture enhancement
-- Analytics tracking
-- Social media pixels
-
-## 🛠️ Squarespace Integration Points
-
-- **Code Injection**: Add custom HTML/JS/CSS
-- **Custom CSS**: Override default styles
-- **Code Blocks**: Add custom functionality to specific pages
-- **Marketing**: Integrate third-party tools
-
-## 📝 Kickstarter Campaign Checklist
-
-- [ ] Install Kickstarter pre-launch widget
-- [ ] Set up email capture with Mailchimp/ConvertKit
-- [ ] Add Facebook Pixel for retargeting
-- [ ] Configure Google Analytics
-- [ ] Create countdown timer
-- [ ] Add social sharing buttons
-- [ ] Set up referral tracking
-
-## 🔗 Resources
-
-- [Squarespace Code Injection Guide](https://support.squarespace.com/hc/en-us/articles/205815908)
-- [Kickstarter Pre-Launch Best Practices](https://www.kickstarter.com/blog)
-- [Squarespace Developer Platform](https://developers.squarespace.com)
-
-## 📄 License
-
-© 2025 Golden Wings Robyn. All rights reserved.
+Issues and pull requests are welcome! Open an issue if you have questions about adapting the layout or want to share
+improvements. And if you launch the campaign, we’d love to celebrate with you—Slay Mode forever. ✈️
