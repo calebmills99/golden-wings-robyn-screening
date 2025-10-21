@@ -1,7 +1,7 @@
 {
-  "name": "golden-wings-robyn-kickstarter",
+  "name": "golden-wings-robyn-screening",
   "version": "1.0.0",
-  "description": "Golden Wings Robyn - Kickstarter Pre-Launch Campaign",
+  "description": "Golden Wings Robyn - Screening Process",
   "main": "index.js",
   "scripts": {
     "dev": "next dev",

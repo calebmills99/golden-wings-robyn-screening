@@ -49,7 +49,7 @@ analytics/
 
 ### **1. Deploy to Vercel**
 ```bash
-cd /path/to/golden-wings-robyn-kickstarter
+cd /path/to/golden-wings-robyn-screening
 vercel --prod
 ```
 

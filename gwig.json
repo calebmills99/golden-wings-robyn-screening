@@ -1,6 +1,6 @@
 {
   "$schema": "./gwig-schema.json",
-  "name": "Golden Wings Robyn Kickstarter",
+  "name": "Golden Wings Robyn Screening",
   "version": "1.0.0",
   "slayLevel": "COSMIC",
   "description": "Official digital presence for Golden Wings: A 52-year documentary journey",
@@ -59,7 +59,7 @@
   "deployment": {
     "platform": "vercel",
     "domains": [
-      "golden-wings-robyn-kickstarter.vercel.app",
+      "golden-wings-robyn-screening.vercel.app",
       "golden-wings-robyn.com"
     ],
     "environment": "production"

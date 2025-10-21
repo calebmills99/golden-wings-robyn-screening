@@ -1,6 +1,6 @@
-# Golden Wings Robyn - Squarespace Kickstarter Campaign
+# Golden Wings Robyn - Squarespace Screening Campaign
 
-Custom code repository for the Golden Wings Robyn Kickstarter pre-launch campaign on Squarespace.
+Custom code repository for the Golden Wings Robyn screening campaign on Squarespace.
 
 ## 🎯 Purpose
 
@@ -9,7 +9,7 @@ This repository contains custom code injections, tracking scripts, and marketing
 ## 📁 Repository Structure
 
 ```
-golden-wings-robyn-kickstarter/
+golden-wings-robyn-screening/
 ├── code-injection/
 │   ├── header/           # Code for Settings > Advanced > Code Injection > Header
 │   ├── footer/           # Code for Settings > Advanced > Code Injection > Footer
