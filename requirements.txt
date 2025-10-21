@@ -1,0 +1,4 @@
+# Python dependencies for Golden Wings Robyn project
+
+# For scene_storyboard.py - scene change detection and storyboard generation
+Pillow>=10.2.0
