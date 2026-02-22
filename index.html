@@ -1,108 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Golden Wings Robyn - Kickstarter Pre-Launch</title>
-    <meta name="description" content="Join the Golden Wings Robyn Kickstarter pre-launch. A documentary 52 years in the making.">
-    
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: linear-gradient(135deg, #FFD700, #FF6B6B);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            text-align: center;
-            padding: 2rem;
-        }
-        
-        .container {
-            max-width: 800px;
-            animation: fadeIn 1s ease-out;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-        }
-        
-        .tagline {
-            font-size: 1.5rem;
-            margin-bottom: 3rem;
-            opacity: 0.9;
-        }
-        
-        .links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            justify-content: center;
-            margin-top: 3rem;
-        }
-        
-        .link-button {
-            display: inline-block;
-            padding: 1rem 2rem;
-            background: white;
-            color: #333;
-            text-decoration: none;
-            border-radius: 50px;
-            font-weight: bold;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-        }
-        
-        .link-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
-        }
-        
-        .link-button.primary {
-            background: #FFD700;
-            color: #333;
-        }
-        
-        .footer {
-            margin-top: 4rem;
-            font-size: 0.9rem;
-            opacity: 0.8;
-        }
-        
-        @media (max-width: 768px) {
-            h1 { font-size: 2rem; }
-            .tagline { font-size: 1.2rem; }
-            .links { flex-direction: column; align-items: center; }
-            .link-button { width: 200px; text-align: center; }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Wings - Find Your WINGS</title>
+  <meta name="description" content="Find Your WINGS. Watch the Golden Wings documentary featuring Robyn Stewart's incredible 50+ year career as an American Airlines flight attendant.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fade-in {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in { animation: fade-in 1s ease-out forwards; }
+  </style>
 </head>
-<body>
-    <div class="container">
-        <h1>✈️ Golden Wings Robyn</h1>
-        <p class="tagline">A documentary 52 years in the making</p>
-        
-        <div class="links">
-            <a href="/timeline.html" class="link-button primary">View Timeline</a>
-            <a href="/countdown-widget.html" class="link-button">Launch Countdown</a>
-            <a href="/signup-test.html" class="link-button">Get Notified</a>
-            <a href="/league-charter/" class="link-button">League Charter</a>
-        </div>
-        
-        <div class="footer">
-            <p>🌟 SLAY MODE: ACTIVATED 🌟</p>
-            <p style="margin-top: 0.5rem;">Golden Wingers Intergalactic League</p>
-        </div>
+<body class="min-h-screen bg-gradient-to-b from-blue-50 to-white">
+  
+  <header class="relative overflow-hidden bg-gradient-to-r from-blue-900 to-blue-700 text-white min-h-[60vh] flex items-center">
+    <video
+      autoplay
+      loop
+      muted
+      playsinline
+      class="absolute inset-0 w-full h-full object-cover"
+      poster="/videos/poster.jpg"
+    >
+      <source src="/videos/clouds-aerial.mp4" type="video/mp4">
+    </video>
+
+    <div class="absolute inset-0 bg-black opacity-40"></div>
+
+    <div class="relative container mx-auto px-6 py-24 text-center z-10">
+      <img src="https://imgur.com/0TQ8Vy9.png" alt="Golden Wings logo" class="mx-auto mb-6 w-32 h-auto drop-shadow-lg" loading="lazy">
+      <h1 class="text-5xl md:text-7xl font-bold mb-6 animate-fade-in">Golden Wings</h1>
+      <p class="text-2xl md:text-3xl mb-2 opacity-95 font-semibold tracking-wide">Find Your WINGS</p>
+      <p class="text-lg md:text-xl mb-6 opacity-80">A 50-Year Journey Through Aviation History</p>
+      <a href="#rsvp" class="inline-block bg-white text-blue-900 font-bold px-8 py-4 rounded-lg hover:bg-blue-50 transform hover:scale-105 transition-all">
+        Watch Free Now
+      </a>
     </div>
+  </header>
+
+  <section class="container mx-auto px-6 py-16">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-8 text-blue-900">About the Film</h2>
+      <p class="text-lg text-gray-700 leading-relaxed mb-6">
+        Golden Wings chronicles the remarkable career of Robyn Stewart, an American Airlines flight attendant whose 50+ years in the skies witnessed the transformation of commercial aviation.
+      </p>
+      <p class="text-lg text-gray-700 leading-relaxed mb-6">
+        Through intimate interviews and archival footage, this documentary captures stories of courage, dedication, and the evolution of an industry that connected the world.
+      </p>
+    </div>
+  </section>
+
+  <section id="rsvp" class="bg-blue-50 py-16">
+    <div class="container mx-auto px-6">
+      <div class="max-w-2xl mx-auto bg-white rounded-lg shadow-xl p-8">
+        <h2 class="text-3xl font-bold text-center mb-8 text-blue-900">Get Instant Access</h2>
+
+        <form id="rsvp-form" class="space-y-6">
+          <div>
+            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label>
+            <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500">
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+            <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500">
+          </div>
+
+          <div>
+            <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500">
+          </div>
+
+          <div>
+            <label for="source" class="block text-sm font-medium text-gray-700 mb-2">How did you hear about us?</label>
+            <input type="text" id="source" name="source" placeholder="Friend, Social Media, etc." required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500">
+          </div>
+
+          <!-- Honeypot -->
+          <div style="position: absolute; left: -9999px; opacity: 0;">
+            <label for="hp-check">Do not fill this field</label>
+            <input type="text" id="hp-check" name="hp-check" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button type="submit" class="w-full bg-blue-600 text-white font-bold py-4 px-6 rounded-lg hover:bg-blue-700 transform hover:scale-105 transition-all">
+            Get Watch Link
+          </button>
+
+          <div id="form-feedback" class="hidden text-center p-4 rounded-lg"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-100 py-8 text-center text-sm text-gray-600">
+    <div class="container mx-auto">
+      <p>&copy; 2026 Golden Wings. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // NEW DEPLOYED WORKER URL
+    const WORKER_URL = 'https://gwingz-worker.calebmills99.workers.dev';
+
+    document.getElementById('rsvp-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      
+      const feedback = document.getElementById('form-feedback');
+      const submitBtn = e.target.querySelector('button[type="submit"]');
+      
+      const formData = {
+        name: document.getElementById('name').value,
+        email: document.getElementById('email').value,
+        phone: document.getElementById('phone').value,
+        source: document.getElementById('source').value,
+        'hp-check': document.getElementById('hp-check').value
+      };
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+      feedback.classList.add('hidden');
+
+      try {
+        const response = await fetch(WORKER_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(formData)
+        });
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          feedback.className = 'text-center p-4 rounded-lg bg-green-100 text-green-800';
+          feedback.textContent = 'Success! Check your email for the watch link.';
+          e.target.reset();
+        } else {
+          throw new Error(result.error || 'Submission failed');
+        }
+      } catch (error) {
+        console.error('Submission error:', error);
+        feedback.className = 'text-center p-4 rounded-lg bg-red-100 text-red-800';
+        feedback.textContent = 'Error: ' + error.message + '. Please try again or contact support.';
+      } finally {
+        feedback.classList.remove('hidden');
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Get Watch Link';
+      }
+    });
+  </script>
 </body>
 </html>
