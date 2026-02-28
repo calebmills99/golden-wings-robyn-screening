@@ -4,7 +4,7 @@
 class GoldenWingsAnalytics {
   constructor(config = {}) {
     this.baseUrl = config.baseUrl || 'https://your-vercel-app.vercel.app';
-    this.defaultCampaign = config.campaign || 'golden-wings-kickstarter';
+    this.defaultCampaign = config.campaign || 'golden-wings-robyn-screening';
     this.subscriberId = config.subscriberId || this.generateAnonymousId();
   }
   

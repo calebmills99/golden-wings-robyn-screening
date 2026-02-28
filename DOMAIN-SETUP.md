@@ -2,7 +2,7 @@
 
 ## Step 1: In Vercel Dashboard
 1. Go to your project: https://vercel.com/dashboard
-2. Click on "golden-wings-robyn-kickstarter"
+2. Click on "golden-wings-robyn-screening"
 3. Go to "Settings" → "Domains"
 4. Click "Add Domain"
 5. Enter: `golden-wings-robyn.com`
