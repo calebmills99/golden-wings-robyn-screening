@@ -45,6 +45,27 @@ Scripts in `code-injection/marketing/` for:
 - **Code Blocks**: Add custom functionality to specific pages
 - **Marketing**: Integrate third-party tools
 
+## 🎬 Video Processing Tools
+
+### Scene Storyboard Generator
+
+The `scene_storyboard.py` script detects scene changes in video files and generates a visual storyboard for documentary planning and review.
+
+**Requirements:**
+- Python 3.7+
+- ffmpeg (must be installed and in PATH)
+- Pillow (install via: `pip install -r requirements.txt`)
+
+**Usage:**
+```bash
+python3 scene_storyboard.py video.mp4 -t 0.4 -c 5 -o storyboard.png
+```
+
+**Options:**
+- `-t, --threshold`: Scene change detection sensitivity (0-1, default: 0.4)
+- `-c, --cols`: Number of columns in the storyboard grid (default: 5)
+- `-o, --output`: Output filename (default: storyboard.png)
+
 ## 📝 Kickstarter Campaign Checklist
 
 - [ ] Install Kickstarter pre-launch widget
